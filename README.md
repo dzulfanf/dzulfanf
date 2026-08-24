@@ -85,5 +85,3 @@ Some projects are intentionally designed as experiments and deep dives rather th
 ## Contact
 
 * Email: [dzulfan.dev@gmail.com](mailto:dzulfan.dev@gmail.com)
-* Website: https://dzulfan.dev
-* LinkedIn: https://www.linkedin.com/in/dzulfan-fadli/
