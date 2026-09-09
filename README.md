@@ -7,61 +7,31 @@ I'm currently expanding my expertise toward **full-stack engineering**, with a g
 ## Tech Stack
 
 ### Frontend
-
-* React
-* Next.js
-* TypeScript
-* Tailwind CSS
+React, Next.js, TypeScript, Tailwind CSS
 
 ### Backend
-
-* Node.js
-* NestJS
-* Laravel
-* PHP
-* REST APIs
+Node.js, NestJS, Laravel, PHP, REST APIs
 
 ### Database & Infrastructure
-
-* PostgreSQL
-* Supabase
-* Docker
-* Vercel
-* AWS
+PostgreSQL, Supabase, Docker, Vercel, AWS
 
 ### Testing
-
-* Jest
-* Cypress
-* Playwright
+Jest, Cypress, Playwright
 
 ### Monitoring & Observability
-
-* Sentry
+Sentry
 
 ### Web & Analytics
-
-* Technical SEO
-* Google Analytics
+Technical SEO, Google Analytics
 
 ### Design & Prototyping
-
-* Figma
-* Adobe XD
-* Stitch
+Figma, Adobe XD, Stitch
 
 ### AI-Assisted Development
-
-* AI-assisted coding
-* AI-assisted research & documentation
-* AI-assisted testing and code review
-* AI-assisted engineering workflows
+AI-assisted: coding, research & documentation, testing and code review, and engineering workflows
 
 ## Familiar With
-
-* Vue.js
-* Nuxt
-* Svelte
+Vue.js, Nuxt, Svelte
 
 ## Currently Exploring
 
