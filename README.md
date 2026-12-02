@@ -6,7 +6,7 @@ Frontend Engineer focused on building fast, scalable, and user-friendly web appl
 
 | Category | Technologies |
 |---|---|
-| **Frontend** | React, Next.js, TypeScript, Tailwind CSS |
+| **Frontend** | React, Next.js, Vue, Nuxt, TypeScript, Tailwind CSS |
 | **Backend** | Node.js, NestJS, Laravel, PHP, REST APIs |
 | **Database** | PostgreSQL, Supabase |
 | **Infrastructure** | Docker, Vercel, AWS |
@@ -16,7 +16,7 @@ Frontend Engineer focused on building fast, scalable, and user-friendly web appl
 | **Design** | Figma, Adobe XD, Stitch |
 | **AI Engineering** | AI-assisted Development, Research, Testing & Code Review |
 
-**Familiar With:** Vue.js, Nuxt, Svelte
+**Familiar With:** Svelte
 
 ## Currently Exploring
 
