@@ -12,6 +12,7 @@ Frontend Engineer focused on building fast, scalable, and user-friendly web appl
 | **Infrastructure** | Docker, Vercel, AWS |
 | **Testing** | Jest, Cypress, Playwright |
 | **Monitoring** | Sentry |
+| **Documentation** | Storybook |
 | **Analytics & SEO** | Google Analytics, Technical SEO |
 | **Design** | Figma, Adobe XD, Stitch |
 | **AI Engineering** | AI-assisted Development, Research, Testing & Code Review |
