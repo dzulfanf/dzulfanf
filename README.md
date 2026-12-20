@@ -43,4 +43,4 @@ I enjoy understanding systems from first principles and turning that understandi
 
 ## Contact
 
-📧 [dzulfan.dev@gmail.com](mailto:dzulfan.dev@gmail.com)
+📧 [hello@dzulfan.dev](mailto:hello@dzulfan.dev) | [dzulfan.dev@gmail.com](mailto:dzulfan.dev@gmail.com)
